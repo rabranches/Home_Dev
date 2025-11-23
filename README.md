@@ -1,2 +1,2 @@
 # Home_Dev
-siftware feito em casa
+software feito em casa
